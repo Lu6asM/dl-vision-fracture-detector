@@ -7,4 +7,5 @@ numpy
 pillow
 transformers==5.8.1
 grad-cam==1.5.5
+opencv-python-headless
 pandas
